@@ -250,7 +250,7 @@
         const body = encodeURIComponent(`Nombre: ${name}\nCorreo: ${email}\nTeléfono: ${phone || 'No indicado'}\n\nMensaje:\n${message}`);
         successMsg.textContent = 'Se abrirá tu aplicación de correo para enviar la solicitud.';
         successMsg.classList.remove('hidden');
-        window.location.href = `mailto:info@graserora.com.mx?subject=${subject}&body=${body}`;
+        window.location.href = `mailto:info@grasesoria.com.mx?subject=${subject}&body=${body}`;
         setTimeout(() => successMsg.classList.add('hidden'), 5000);
       });
     }
